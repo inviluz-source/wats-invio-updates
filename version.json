@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/inviluz-source/wats-invio-updates/releases/download/v1.0.5/wats-invio-v1.0.5.zip",
-  "sha256": "11dcecd48c728e2792ece33476384265a365e977d984dcb94ed9a9ac24eb6674",
-  "notes": "Triagem inteligente por palavras-chave e assistencia tecnica com supervisor operacional (tecnicos so por encaminhamento interno)."
+  "version": "1.0.6",
+  "url": "https://github.com/inviluz-source/wats-invio-updates/releases/download/v1.0.6/wats-invio-v1.0.6.zip",
+  "sha256": "0765c2973df38d402277fa0d8523fb626a1cb45a7387af6515bb2c4031bad2e6",
+  "notes": "Aba Agenda de servicos: ordens de servico, status, designacao de tecnicos, atrasados e historico."
 }
